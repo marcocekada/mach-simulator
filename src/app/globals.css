@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+:root {
+  --background: #060610;
+  --foreground: #ededed;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1a3a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2a2a4a;
+}
+
+/* Range input styling */
+input[type="range"] {
+  -webkit-appearance: none;
+  background: transparent;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  background: #06b6d4;
+  cursor: pointer;
+  border: 2px solid #0a0a1a;
+  margin-top: -5px;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 6px;
+  background: #1a1a3a;
+  border-radius: 3px;
+}
+
+/* Selection */
+::selection {
+  background: rgba(6, 182, 212, 0.3);
+}
+
+/* Leaflet map tooltips */
+.map-tooltip {
+  background: rgba(0, 0, 0, 0.8) !important;
+  border: 1px solid rgba(100, 100, 140, 0.4) !important;
+  border-radius: 4px !important;
+  padding: 2px 6px !important;
+  font-family: ui-monospace, monospace !important;
+  font-size: 9px !important;
+  font-weight: bold !important;
+  letter-spacing: 0.1em !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5) !important;
+}
+
+.map-tooltip::before {
+  border-top-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.map-tooltip-launch {
+  color: #ff3333 !important;
+  border-color: rgba(255, 51, 51, 0.4) !important;
+}
+
+.map-tooltip-target {
+  color: #ff0044 !important;
+  border-color: rgba(255, 0, 68, 0.4) !important;
+}
+
+.map-tooltip-defense {
+  color: #00ff88 !important;
+  border-color: rgba(0, 255, 136, 0.4) !important;
+}
+
+.map-tooltip-intercept {
+  color: #00ffaa !important;
+  border-color: rgba(0, 255, 170, 0.4) !important;
+}
+
+/* Leaflet overrides for dark theme */
+.leaflet-container {
+  background: #080810 !important;
+}
+
+.leaflet-control-zoom a {
+  background: rgba(10, 10, 20, 0.9) !important;
+  color: #8a8aaa !important;
+  border-color: rgba(100, 100, 140, 0.3) !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background: rgba(20, 20, 40, 0.9) !important;
+  color: #06b6d4 !important;
+}

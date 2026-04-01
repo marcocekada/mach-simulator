@@ -1,0 +1,69 @@
+{
+  "scenarios": [
+    {
+      "id": "russia-europe",
+      "name": "Kaliningrad -> Berlin",
+      "launchLat": 54.7104,
+      "launchLon": 20.4522,
+      "targetLat": 52.52,
+      "targetLon": 13.405,
+      "missileId": "iskander",
+      "defenseId": "patriot-pac3",
+      "defenseLat": 52.52,
+      "defenseLon": 13.405,
+      "description": "European tactical scenario - SRBM from Kaliningrad"
+    },
+    {
+      "id": "china-taiwan",
+      "name": "Fujian -> Taipei",
+      "launchLat": 26.0745,
+      "launchLon": 119.2965,
+      "targetLat": 25.033,
+      "targetLon": 121.5654,
+      "missileId": "dongfeng-21d",
+      "defenseId": "patriot-pac3",
+      "defenseLat": 25.033,
+      "defenseLon": 121.5654,
+      "description": "Taiwan Strait scenario - Chinese MRBM"
+    },
+    {
+      "id": "icbm-usa-russia",
+      "name": "Montana -> Moscow",
+      "launchLat": 47.65,
+      "launchLon": -111.0,
+      "targetLat": 55.7558,
+      "targetLon": 37.6173,
+      "missileId": "minuteman-iii",
+      "defenseId": "s500",
+      "defenseLat": 55.7558,
+      "defenseLon": 37.6173,
+      "description": "Intercontinental ICBM scenario USA-Russia"
+    },
+    {
+      "id": "hypersonic-test",
+      "name": "Hypersonic Test: Black Sea",
+      "launchLat": 45.0,
+      "launchLon": 38.0,
+      "targetLat": 41.0082,
+      "targetLon": 28.9784,
+      "missileId": "kinzhal",
+      "defenseId": "s400",
+      "defenseLat": 41.0082,
+      "defenseLon": 28.9784,
+      "description": "Kinzhal hypersonic test over Black Sea"
+    },
+    {
+      "id": "india-pakistan",
+      "name": "Lahore -> New Delhi",
+      "launchLat": 31.5204,
+      "launchLon": 74.3587,
+      "targetLat": 28.6139,
+      "targetLon": 77.209,
+      "missileId": "shaheen-iii",
+      "defenseId": "s400",
+      "defenseLat": 28.6139,
+      "defenseLon": 77.209,
+      "description": "Indian subcontinent scenario"
+    }
+  ]
+}
